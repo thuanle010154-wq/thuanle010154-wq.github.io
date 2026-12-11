@@ -1,56 +1,138 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <meta charset="utf-8">
-    <!-- Giúp trang web hiển thị vừa vặn trên màn hình iPhone -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moden 6 plus</title>
+<style>
+*{-webkit-box-sizing:border-box;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.3 Helvetica,Arial,sans-serif;color:#000;background:#c7cdd4;
+background-image:-webkit-linear-gradient(left,#c5cbd3 50%,#cbd1d8 50%);
+background-image:linear-gradient(to right,#c5cbd3 50%,#cbd1d8 50%);background-size:8px 8px}
+a{text-decoration:none;color:#1f4a9c}
+.gnav,.hero{display:none}
+
+/* ---------- Phone: Cydia look ---------- */
+.navbar{height:44px;line-height:44px;text-align:center;color:#fff;font-weight:bold;font-size:20px;
+text-shadow:0 -1px 0 rgba(0,0,0,.5);border-bottom:1px solid #2d3642;background:#6d84a2;
+background-image:-webkit-linear-gradient(top,#a5b8cf 0%,#7b93b4 50%,#6a84a8 51%,#7b93b6 100%);
+background-image:linear-gradient(to bottom,#a5b8cf 0%,#7b93b4 50%,#6a84a8 51%,#7b93b6 100%)}
+.wrap{padding:6px 0 10px}
+.tag{margin:14px 20px 0;text-align:center;font-size:14px;color:#4c566c;text-shadow:0 1px 0 #fff}
+h2{margin:16px 20px 6px;font-size:17px;color:#4c566c;text-shadow:0 1px 0 #fff}
+ul.g{list-style:none;margin:0 10px;padding:0;background:#fff;border:1px solid #a1a7b0;border-radius:8px;overflow:hidden;
+-webkit-box-shadow:0 1px 0 rgba(255,255,255,.8);box-shadow:0 1px 0 rgba(255,255,255,.8)}
+ul.g li{border-top:1px solid #d9d9d9}
+ul.g li:first-child{border-top:0}
+ul.g a{display:block;position:relative;padding:12px 30px 12px 12px;color:#000}
+ul.g a:active{background:#3b7bd8;color:#fff}
+ul.g a:after{content:"\203A";position:absolute;right:12px;top:50%;margin-top:-17px;font-size:30px;line-height:34px;color:#9a9a9a}
+.n{display:block;font-weight:bold}
+.d{display:block;margin-top:2px;font-size:13px;color:#666}
+.addg ul.g a{text-align:center;color:#244a8f;font-weight:bold;padding-right:12px}
+.addg ul.g a:after{content:""}
+.src{margin:6px 20px 0;text-align:center;font-size:12px;color:#5b6678;text-shadow:0 1px 0 #fff;word-wrap:break-word}
+.foot{margin:20px 10px;text-align:center;font-size:12px;color:#5b6678;text-shadow:0 1px 0 #fff}
+
+.dt{margin:14px 20px 0;font-size:22px;line-height:1.2;color:#222;text-shadow:0 1px 0 #fff}
+.dv{margin:2px 20px 0;font-size:14px;color:#4c566c;text-shadow:0 1px 0 #fff}
+.shots{margin:0 10px 12px;padding:10px 0 10px 10px;white-space:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;background:#fff;border:1px solid #a1a7b0;border-radius:8px}
+.shots img{display:inline-block;width:150px;height:auto;margin-right:10px;border:1px solid #bbb;vertical-align:top}
+ul.g li.t{padding:12px;font-size:15px;line-height:1.4}
+.it{display:block;margin-top:2px;font-size:14px;color:#555}
+ul.g li.t a{display:inline;padding:0;color:#1f4a9c}
+ul.g li.t a:after{content:""}
+ul.g li.back a{text-align:center;color:#244a8f;font-weight:bold;padding-right:12px}
+ul.g li.back a:after{content:""}
+
+/* ---------- PC: Apple 2012 look ---------- */
+@media (min-width:768px){
+body{background:#fff;font:14px/1.5 "Lucida Grande","Lucida Sans Unicode",Helvetica,Arial,sans-serif;color:#333}
+a{color:#0070c9}
+a:hover{text-decoration:underline}
+.navbar,.addg,.tag{display:none}
+.gnav{display:block;height:40px;line-height:40px;text-align:center;background:#3a3a3a;border-bottom:1px solid #000;
+background-image:-webkit-linear-gradient(top,#5a5a5a 0%,#3a3a3a 50%,#2a2a2a 100%);
+background-image:linear-gradient(to bottom,#5a5a5a 0%,#3a3a3a 50%,#2a2a2a 100%)}
+.gnav a{display:inline-block;padding:0 28px;font-size:12px;color:#d0d0d0;text-shadow:0 -1px 0 #000}
+.gnav a:hover{color:#fff;text-decoration:none}
+.hero{display:block;text-align:center;padding:64px 20px 56px;border-bottom:1px solid #d6d6d6;background:#f5f5f5;
+background-image:-webkit-linear-gradient(top,#fff 0%,#ececec 100%);background-image:linear-gradient(to bottom,#fff 0%,#ececec 100%)}
+.hero h1{margin:0 0 8px;font:normal 56px/1.1 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#333;text-shadow:0 1px 0 #fff}
+.hero p{margin:0;font-size:21px;color:#777}
+.hero .su{margin-top:14px;font-size:12px;color:#999}
+.btn{display:inline-block;margin-top:26px;padding:9px 30px;font-size:16px;color:#fff !important;text-shadow:0 -1px 0 rgba(0,0,0,.35);
+border:1px solid #1a4b8f;border-radius:5px;background:#3f7fd0;
+background-image:-webkit-linear-gradient(top,#74aaec 0%,#3f7fd0 50%,#2f6fc4 51%,#3a7ad0 100%);
+background-image:linear-gradient(to bottom,#74aaec 0%,#3f7fd0 50%,#2f6fc4 51%,#3a7ad0 100%);
+-webkit-box-shadow:0 1px 2px rgba(0,0,0,.3);box-shadow:0 1px 2px rgba(0,0,0,.3)}
+.btn:hover{text-decoration:none}
+.wrap{max-width:900px;margin:0 auto;padding:30px 20px 0}
+h2{margin:26px 0 18px;padding-bottom:8px;border-bottom:1px solid #ddd;font:normal 28px "Helvetica Neue",Helvetica,Arial,sans-serif;color:#333;text-shadow:none}
+ul.g{margin:0;background:none;border:0;border-radius:0;overflow:visible;-webkit-box-shadow:none;box-shadow:none}
+ul.g:after{content:"";display:block;clear:both}
+ul.g li{float:left;width:31.33%;min-height:110px;margin:0 3% 24px 0;border:1px solid #d6d6d6;border-radius:6px;background:#fafafa;
+background-image:-webkit-linear-gradient(top,#fff,#f2f2f2);background-image:linear-gradient(to bottom,#fff,#f2f2f2)}
+ul.g li:nth-child(3n){margin-right:0}
+ul.g li:first-child{border-top:1px solid #d6d6d6}
+ul.g a{padding:16px;color:#333}
+ul.g a:active{background:none;color:#333}
+ul.g a:hover{text-decoration:none}
+ul.g a:after{content:"Learn more \203A";position:static;display:block;margin:12px 0 0;font-size:12px;line-height:1.2;color:#0070c9}
+.n{font:normal 19px "Helvetica Neue",Helvetica,Arial,sans-serif}
+.d{font-size:12px}
+ul.l li,ul.l li:first-child{float:none;width:auto;min-height:0;margin:0 0 6px;border:0;background:none}
+ul.l a{padding:0}
+ul.l a:after{content:"";display:none}
+.src{display:none}
+.foot{clear:both;margin:40px 0 0;padding:22px 20px;border-top:1px solid #d6d6d6;background:#f2f2f2;font-size:11px;color:#777;text-shadow:none}
+.dt{margin:0 0 2px;font:normal 40px/1.2 "Helvetica Neue",Helvetica,Arial,sans-serif;color:#333;text-shadow:0 1px 0 #fff}
+.dv{margin:0 0 10px;font-size:16px;color:#777;text-shadow:none}
+.shots{margin:0 0 20px;padding:14px 0 14px 14px;border:1px solid #d6d6d6;border-radius:6px;background:#fafafa}
+.shots img{width:200px}
+ul.p{border:1px solid #d6d6d6;border-radius:6px;background:#fff;overflow:hidden}
+ul.p li,ul.p li:first-child,ul.p li:nth-child(3n){float:none;width:auto;min-height:0;margin:0;border:0;border-top:1px solid #e5e5e5;border-radius:0;background:none}
+ul.p li:first-child{border-top:0}
+ul.p a{padding:12px 34px 12px 16px}
+ul.p a:after{content:"\203A";position:absolute;right:14px;top:50%;margin:-16px 0 0;font-size:26px;line-height:32px;color:#999}
+ul.g li.t{padding:12px 16px}
+ul.g li.t a:after,ul.g li.back a:after,ul.p li.back a:after{content:""}
+}
+</style>
 </head>
-<body>
-
-    <h1>Moden 6 plus</h1>
-    <p class="developer">develop by:Vinh</p>
-
-    <!-- Mục 1: Hình ảnh minh họa -->
-    <div class="section-title">Screenshots:</div>
-    <div class="box">
-        <div class="screenshot-container">
-            <!-- Đường dẫn tương đối gọi ảnh cùng thư mục -->
-            <img src="https://thuanle010154-wq.github.io/depictions/com.thevinh.moden6plus/screenshot1.PNG" alt="Home? (page1)" width="200"> 
-            <img src="https://thuanle010154-wq.github.io/depictions/com.thevinh.moden6plus/screenshot2.PNG" alt="Home? (page2)" width="200">
-        </div>
-    </div>
-
-    <!-- Mục 2: Mô tả tính năng -->
-    <h2>tutorial: <a href="https://docs.google.com/document/d/17osbY15QOP39STaw0Ucx4juxVTqmN8qTlx_PcOyY_L4/edit?usp=sharing">How to apply moden 6 plus theme</a></h2>
-
-        <h2>app icon:</h2>
-  
-        <h3>=>ios stock icon</h3>
- <h3>=>Anemone App</h3>
- <h3>=>Apple apps:</h3>
- <p>->apple empolye? (Apple connect and Apple University App)</p>
-  <p>->music memos</p>
- <p>->Ios beta feedback app</p>
-  <p>->unused Apple classroom app and Swift playground</p>
- <p>->iTunes remote app</p>
- 
-  <h3>=>Cydia apps:</h3>
- <p>->Cydia "store" App</p>
-  <p>->Filza file manager</p>
- <p>->iCleaner app</p>
-   <h3>=>famous vietnamese apps:</h3>
- <p>->Zalo App</p>
-  <p>->Grab App</p>
-<br>
-<p>more in futrue update:<a href="https://thuanle010154-wq.github.io/depictions/com.thevinh.moden6plus/RN.html"> Release note</a></p>
-  <h2>credis:</h2>
-  <p>credis:vinh:clock remake, TV app, Swift playgroud, music memos, feadback, calceder (bad), Watch app, overlay ios 6 glass look app icon for cydia app like icleaner and filza file manager, some setting icon not make exist on ios 6 or make from scrach,recreate 2014 google trasnlate and google app icon (the lastest vesion of ios 6 suppuorted), recreate v3.2 zalo app icon </p>
-  <p>(Apple: offical app icon)*</p>
- <p>[commuity: custom icon that not exist on ios 6 (r/Skeuomorphism in reddit?)]*</p>
-  <p>*all icon come inside zagnut53:<a href="https://github.com/zagnut531/iOS-6-Icons">iOS 6 Icons in github</a> </p>
-  <p>all icon not metion in credit is from online or rip file from a app</p>
-  <h2>Requirements:</h2>
-  <p> <a href="cydia://package/com.anemonetheming.anemone"> com.anemonetheming.anemone</a>(>= 2.0) </p>
-  <p>iOS 7 to 10</p>
+<body ontouchstart="">
+<div class="wrap">
+<h1 class="dt">Moden 6 plus</h1>
+<div class="dv">Developed by Vinh</div>
+<h2>Screenshots</h2>
+<div class="shots"><img src="https://thuanle010154-wq.github.io/depictions/com.thevinh.moden6plus/screenshot1.PNG" alt="Screenshot 1"><img src="https://thuanle010154-wq.github.io/depictions/com.thevinh.moden6plus/screenshot2.PNG" alt="Screenshot 2"></div>
+<ul class="g p">
+<li><a href="https://thuanle010154-wq.github.io/depictions/com.thevinh.moden6plus/RN.html"><span class="n">Release Notes</span></a></li>
+<li><a href="https://docs.google.com/document/d/17osbY15QOP39STaw0Ucx4juxVTqmN8qTlx_PcOyY_L4/edit?usp=sharing"><span class="n">Tutorial: How to apply Moden 6 plus theme</span></a></li>
+</ul>
+<h2>App icons</h2>
+<ul class="g p">
+<li class="t"><b>iOS stock icon</b></li>
+<li class="t"><b>Anemone App</b></li>
+<li class="t"><b>Apple apps</b><span class="it">Apple employee? (Apple Connect and Apple University app)</span><span class="it">Music Memos</span><span class="it">iOS Beta Feedback app</span><span class="it">Unused Apple Classroom app and Swift Playgrounds</span><span class="it">iTunes Remote app</span></li>
+<li class="t"><b>Cydia apps</b><span class="it">Cydia &quot;Store&quot; app</span><span class="it">Filza file manager</span><span class="it">iCleaner app</span></li>
+<li class="t"><b>Famous Vietnamese apps</b><span class="it">Zalo app</span><span class="it">Grab app</span></li>
+</ul>
+<h2>Credits</h2>
+<ul class="g p">
+<li class="t">Vinh: clock remake, TV app, Swift Playgrounds, Music Memos, Feedback, Calendar (bad), Watch app, iOS 6 glass-look overlay icons for Cydia apps like iCleaner and Filza file manager, some Settings icons that don&#x27;t exist on iOS 6 or were made from scratch, recreated 2014 Google Translate and Google app icons (the latest version iOS 6 supports), recreated v3.2 Zalo app icon</li>
+<li class="t">(Apple: official app icon)*</li>
+<li class="t">[community: custom icons that don&#x27;t exist on iOS 6 (r/Skeuomorphism on Reddit?)]*</li>
+<li class="t">*all of these icons come from zagnut531: <a href="https://github.com/zagnut531/iOS-6-Icons">iOS 6 Icons on GitHub</a></li>
+<li class="t">All icons not mentioned in the credits are from online or ripped from an app.</li>
+</ul>
+<h2>Requirements</h2>
+<ul class="g p">
+<li><a href="cydia://package/com.anemonetheming.anemone"><span class="n">com.anemonetheming.anemone (&gt;= 2.0)</span></a></li>
+<li class="t">iOS 7 to 10</li>
+</ul>
+</div>
+<div class="foot">Tweaks that are easy for me to make are made by Vinh, without AI.<br>The website is made by AI (yes, this is a controversial thing I do, since I suck at CSS for HTML).</div>
 </body>
 </html>
